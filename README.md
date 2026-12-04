@@ -1,17 +1,54 @@
-# Samuel Rodrigues
+<div align="center">
 
-**Engenheiro da Computação · Desenvolvimento de software, integrações e automação**
+# @cvmm
 
-Na [CVMM Security](https://cvmm001.com/), trabalho no desenvolvimento e na manutenção de software sob medida. Crio APIs, integro sistemas e automatizo etapas de atendimento e operação, com foco na segurança e na confiabilidade das aplicações em produção.
+**Engenheiro da Computação | Salesforce Developer | Android Developer | Python Enthusiast**
 
-## Experiência
+```
+$ whoami
+> Samuel Rodrigues — Engenheiro da Computação & Desenvolvedor Salesforce
+```
 
-- **Backend e automação** — APIs e bots com Python e FastAPI, integrações entre sistemas e serviços em Docker.
-- **Salesforce e CRM** — experiência em mais de 30 projetos corporativos, com automação de processos e integração entre plataformas.
-- **Android** — aplicativos nativos com Java e Firebase, incluindo um app de captura de leads com integração ao Salesforce que desenvolvi no meu TCC.
+</div>
 
-## Projeto em destaque
+---
 
-**Consulta Benefício** é uma plataforma interna que a CVMM Security desenvolve e mantém para uma operação previdenciária. Ela reúne triagem, contatos e acompanhamento de casos em um só fluxo. [Conheça o caso de uso](https://cvmm001.com/#caso-de-uso).
+### Tech Stack
 
-[CVMM Security no GitHub](https://github.com/cvmm-security)
+<div align="center">
+
+![Python](https://img.shields.io/badge/Python-14354C?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Salesforce](https://img.shields.io/badge/Salesforce-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+
+</div>
+
+---
+
+### Sobre mim
+
+- Desenvolvedor **Salesforce** com experiência em **+30 projetos** corporativos
+- Criador de aplicações **Android nativas** com integração CRM
+- Construo ferramentas com **Python**, **FastAPI** e **Docker**
+- Automatizo processos com **bots** e **APIs**
+
+---
+
+### Projetos em destaque
+
+| Projeto | Stack | Descrição |
+|---------|-------|-----------|
+| [**Mv_Promo**](https://github.com/Samuel397/Mv_Promo) | Java, Android, Firebase, Salesforce | App nativo Android de roleta promocional com captura de leads e integração Salesforce — meu **TCC** |
+| [**CvmmPainel**](https://github.com/Samuel397/CvmmPainel) | Python, FastAPI, Docker, MySQL | Painel web administrativo com autenticação OAuth2, blog, geração de PDF e gestão de usuários |
+| [**ConsultaBot**](https://github.com/Samuel397/consultabot) | Python, Aiogram, FastAPI, Docker | Bot Telegram com API própria, rate limiting, containerização completa e túnel Cloudflare |
+
+---
+
+### Atividade no GitHub
+
+[Ver calendário de contribuições](https://github.com/Samuel397?tab=overview)
