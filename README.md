@@ -51,9 +51,11 @@ $ whoami
 
 ### Atividade no GitHub
 
-| Contribuições desde 2021 | Sequência atual | Maior sequência |
-| :---: | :---: | :---: |
-| **3.501** | **5 dias** | **19 dias** |
+<div align="center">
+
+![3.501 contribuições desde 2021, sequência atual de 5 dias e maior sequência de 19 dias.](./assets/github-contributions.svg)
+
+</div>
 
 _Consulta ao calendário do GitHub em 4 de dezembro de 2026 às 15:34 (Brasília), incluindo a contagem agregada de contribuições privadas._
 
